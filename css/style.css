@@ -94,3 +94,54 @@ footer p {
 footer a {
     color: #b7d7f4;
 }
+
+figure {
+    text-align: center;
+    margin: 18px auto;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #75aadb;
+    border-radius: 6px;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #555555;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+caption {
+    font-weight: bold;
+    color: #1b365d;
+    margin-bottom: 8px;
+}
+
+th, td {
+    border: 1px solid #b8c7d9;
+    padding: 9px 10px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #1b365d;
+    color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eaf2fa;
+}
+
+tfoot tr {
+    background-color: #d6e6f5;
+    font-weight: bold;
+}
